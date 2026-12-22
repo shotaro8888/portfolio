@@ -20,6 +20,8 @@ export default function Home() {
             </code>{" "}
             file.
           </h1>
+          <p>TypeScript / Next.js / React のフロントエンドを中心に、Webアプリケーション開発を3年以上経験。週10時間以内・フルリモートで、平日夜と土日を中心に稼働できます。</p>
+          <p>フィジカルAI・ロボティクスの導入支援・現場展開側を目指しています。</p>
           <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
             Looking for a starting point or more instructions? Head over to{" "}
             <a
